@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="IT Undergraduate & Future Software Engineer from Sri Lanka. Skilled in full-stack web development, UI/UX design, and database management. Available for internships and freelance projects." />
+  <meta name="keywords" content="IT undergraduate, software engineer, web developer, Sri Lanka, portfolio, HTML, CSS, JavaScript, PHP, Java, Python" />
+  <meta name="author" content="Your Name" />
+  <meta property="og:title" content="Your Name — IT Undergraduate & Future Software Engineer" />
+  <meta property="og:description" content="Personal portfolio of an IT undergraduate from Sri Lanka with skills in full-stack development, UI/UX design, and database management." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#080c14" />
+  <title>Senal Dilanka — IT Undergraduate | Future QA Engineer</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap-grid.min.css" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Noise texture overlay -->
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- ══ LOADER ══════════════════════════════════════════════ -->
+  <div id="loader" role="status" aria-label="Loading">
+    <div class="loader-logo">Senal's Portfolio</div>
+    <div class="loader-bar"></div>
+  </div>
+
+  <!-- ══ NAVBAR ══════════════════════════════════════════════ -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="#hero" class="nav-logo" aria-label="Home">Senal's Portfolio</a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-controls">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle light/dark mode">
+          <i class="fas fa-sun" aria-hidden="true"></i>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- ══ HERO ════════════════════════════════════════════════ -->
+  <section id="hero" aria-label="Hero section">
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-grid"></div>
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+    </div>
+
+    <div class="container">
+      <div class="hero-inner">
+        <!-- Content -->
+        <div class="hero-content">
+          <div class="hero-badge" data-aos="fade-right">
+            <span class="dot"></span>
+            Available for Opportunities
+          </div>
+
+          <h1 class="hero-name" data-aos="fade-up">
+            <span class="line-1">Hello, I'm</span>
+            <span class="line-2">Senal Dilanka</span>
+          </h1>
+
+          <div class="hero-typing-wrap" data-aos="fade-up">
+            <span id="typing-text" aria-live="polite"></span>
+          </div>
+
+          <p class="hero-desc" data-aos="fade-up">
+            A passionate IT undergraduate from Sri Lanka, results-oriented IT professional with interests in quality assurance, software development, and digital innovation. Focused on delivering high-quality solutions through analytical thinking and continuous learning.
+
+          <div class="hero-cta" data-aos="fade-up">
+            <a href="assets/documents/Senals_CV.pdf" target="_blank" download class="btn-primary" aria-label="Download CV">
+              <i class="fas fa-download" aria-hidden="true"></i> Download CV
+            </a>
+            <a href="#contact" class="btn-outline">
+              <i class="fas fa-envelope" aria-hidden="true"></i> Contact Me
+            </a>
+            <a href="#projects" class="btn-teal">
+              <i class="fas fa-folder-open" aria-hidden="true"></i> View Projects
+            </a>
+          </div>
+
+          <div class="hero-social" data-aos="fade-up">
+            <a href="https://github.com/SenalDilanka" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/senal-dilanka-dilhan" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="mailto:senaldilanka461@gmail.com" aria-label="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
+              <i class="fab fa-x-twitter"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Photo -->
+        <div class="hero-visual" data-aos="zoom-in">
+          <div class="photo-frame">
+            <div class="photo-frame-ring-2" aria-hidden="true"></div>
+            <div class="photo-frame-ring" aria-hidden="true"></div>
+            <div class="photo-wrap">
+              <img src="assets/images/me1.png" alt="Senal Dilanka - IT Undergraduate">
+              <div class="photo-placeholder" role="img" aria-label="Profile photo placeholder">
+                <i class="fas fa-user-circle" aria-hidden="true"></i>
+                <span>Add Your Photo</span>
+              </div>
+            </div>
+            <div class="photo-badge" aria-hidden="true">
+              <i class="fas fa-map-marker-alt"></i>
+              <div class="photo-badge-text">
+                <div class="b1">Based in</div>
+                <div class="b2">Sri Lanka 🇱🇰</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ ABOUT ════════════════════════════════════════════════ -->
+  <section id="about" aria-label="About me">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Get to Know Me</p>
+        <h2 class="section-title">About <span>Me</span></h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="about-grid">
+        <!-- Text -->
+        <div class="about-text" data-aos="fade-right">
+          <h3>IT Undergraduate | Aspiring Software Engineer & QA Engineer</h3>
+          <p>
+            I am an Information Technology undergraduate with a strong passion for Software Engineering and Quality Assurance. I enjoy designing, developing, testing, and improving software applications that are reliable, efficient, and user-focused. My goal is to build high-quality software while ensuring it meets functional requirements, performance standards, and user expectations.
+          </p>
+          <p>
+            Throughout my academic journey, I have gained experience in software development, web technologies, database management, software testing, debugging, and quality assurance practices. I am particularly interested in the Software Development Life Cycle (SDLC), test planning, test case design, manual testing, automation testing, and continuous software improvement.
+          </p>
+          <p>
+            I am committed to writing clean, maintainable code and applying systematic testing approaches to deliver robust software solutions. Currently, I am expanding my technical skills through academic projects, personal development work, and internship opportunities while building a portfolio that demonstrates both my software engineering and QA engineering capabilities.
+          </p>
+          <p>
+            Driven by continuous learning and innovation, I am eager to contribute to teams that value quality, collaboration, and excellence in software development.
+          </p>
+
+          <div class="about-info">
+            <div class="about-info-item">
+              <i class="fas fa-user" aria-hidden="true"></i>
+              <div>
+                <div class="label" style="font-size:0.72rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.08em">Name</div>
+                <strong>Senal Dilanka</strong>
+              </div>
+            </div>
+            <div class="about-info-item">
+              <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+              <div>
+                <div class="label" style="font-size:0.72rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.08em">Location</div>
+                <strong>Sri Lanka</strong>
+              </div>
+            </div>
+            <div class="about-info-item">
+              <i class="fas fa-graduation-cap" aria-hidden="true"></i>
+              <div>
+                <div class="label" style="font-size:0.72rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.08em">Degree</div>
+                <strong>BSc.in IT</strong>
+              </div>
+            </div>
+            <div class="about-info-item">
+              <i class="fas fa-briefcase" aria-hidden="true"></i>
+              <div>
+                <div class="label" style="font-size:0.72rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.08em">Status</div>
+                <strong>Open to Work</strong>
+              </div>
+            </div>
+            <div class="about-info-item">
+              <i class="fas fa-envelope" aria-hidden="true"></i>
+              <div>
+                <div class="label" style="font-size:0.72rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.08em">Email</div>
+                <strong>senaldilanka461@gmail.com</strong>
+              </div>
+            </div>
+            <div class="about-info-item">
+              <i class="fas fa-language" aria-hidden="true"></i>
+              <div>
+                <div class="label" style="font-size:0.72rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:0.08em">Languages</div>
+                <strong>Sinhala, English</strong>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top:32px;display:flex;gap:14px;flex-wrap:wrap;">
+            <a href="assets/documents/Senals_CV.pdf" download target="_blank" class="btn-primary">
+              <i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV
+            </a>
+            <a href="#contact" class="btn-outline">
+              <i class="fas fa-paper-plane" aria-hidden="true"></i> Hire Me
+            </a>
+          </div>
+        </div>
+
+        <!-- Stats -->
+        <div data-aos="fade-left">
+          <div class="stats-grid">
+            <div class="glass-card stat-card">
+              <div class="stat-icon"><i class="fas fa-code" aria-hidden="true"></i></div>
+              <div class="stat-num" data-target="3" data-suffix="+">0+</div>
+              <div class="stat-label">Projects Completed</div>
+            </div>
+            <div class="glass-card stat-card">
+              <div class="stat-icon"><i class="fas fa-certificate" aria-hidden="true"></i></div>
+              <div class="stat-num" data-target="5" data-suffix="+">0+</div>
+              <div class="stat-label">Certifications</div>
+            </div>
+            <div class="glass-card stat-card">
+              <div class="stat-icon"><i class="fas fa-layer-group" aria-hidden="true"></i></div>
+              <div class="stat-num" data-target="7" data-suffix="+">0+</div>
+              <div class="stat-label">Technologies</div>
+            </div>
+            <div class="glass-card stat-card">
+              <div class="stat-icon"><i class="fas fa-mug-hot" aria-hidden="true"></i></div>
+              <div class="stat-num" data-target="500" data-suffix="+">0+</div>
+              <div class="stat-label">Cups of Coffee</div>
+            </div>
+          </div>
+
+          <!-- Strengths -->
+          <div class="glass-card" style="padding:28px;margin-top:20px;">
+            <h4 style="font-family:var(--font-display);font-size:1.1rem;color:var(--text-primary);margin-bottom:18px;">Core Strengths</h4>
+            <div style="display:flex;flex-wrap:wrap;gap:10px;">
+              <span class="tag">Problem Solving</span>
+              <span class="tag teal">Team Collaboration</span>
+              <span class="tag">Attention to Detail</span>
+              <span class="tag teal">Fast Learner</span>
+              <span class="tag">Critical Thinking</span>
+              <span class="tag teal">Communication</span>
+              <span class="tag">Adaptability</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ SKILLS ═══════════════════════════════════════════════ -->
+  <section id="skills" aria-label="Skills">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">What I Know</p>
+        <h2 class="section-title">Technical <span>Skills</span></h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="skills-layout">
+        <!-- Programming Languages -->
+        <div class="glass-card" style="padding:36px;" data-aos="fade-right">
+          <h3 class="skills-col-title">
+            <i class="fas fa-code" aria-hidden="true"></i> Programming Languages
+          </h3>
+
+          <div class="skill-item">
+            <div class="skill-label"><span>HTML5</span><span>95%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="95" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>CSS3</span><span>90%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>JavaScript</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>PHP</span><span>75%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="75" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>Java</span><span>70%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="70" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>Python</span><span>65%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="65" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>SQL</span><span>80%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-label"><span>C</span><span>60%</span></div>
+            <div class="skill-bar"><div class="skill-fill" data-width="60" role="progressbar" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100"></div></div>
+          </div>
+        </div>
+
+        <!-- Tools -->
+        <div data-aos="fade-left">
+          <div class="glass-card" style="padding:36px;margin-bottom:24px;">
+            <h3 class="skills-col-title">
+              <i class="fas fa-tools" aria-hidden="true"></i> Development Tools
+            </h3>
+            <div class="tools-grid">
+              <div class="glass-card tool-chip">
+                <i class="fab fa-git-alt" aria-hidden="true"></i>
+                Git
+              </div>
+              <div class="glass-card tool-chip">
+                <i class="fab fa-github" aria-hidden="true"></i>
+                GitHub
+              </div>
+              <div class="glass-card tool-chip">
+                <i class="fas fa-code" aria-hidden="true"></i>
+                VS Code
+              </div>
+              <div class="glass-card tool-chip">
+                <i class="fas fa-database" aria-hidden="true"></i>
+                MySQL
+              </div>
+              <div class="glass-card tool-chip">
+                <i class="fas fa-server" aria-hidden="true"></i>
+                XAMPP
+              </div>
+              <div class="glass-card tool-chip">
+                <i class="fab fa-figma" aria-hidden="true"></i>
+                Figma
+              </div>
+            </div>
+          </div>
+
+          <!-- Frameworks -->
+          <div class="glass-card" style="padding:36px;">
+            <h3 class="skills-col-title">
+              <i class="fas fa-layer-group" aria-hidden="true"></i> Frameworks & Libraries
+            </h3>
+            <div class="skill-item">
+              <div class="skill-label"><span>Bootstrap 5</span><span>85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label"><span>Postman</span><span>90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label"><span>React (Learning)</span><span>40%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="40"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-label"><span>Node.js (Learning)</span><span>35%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-width="35"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ EDUCATION ════════════════════════════════════════════ -->
+  <section id="education" aria-label="Education">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Academic Journey</p>
+        <h2 class="section-title">My <span>Education</span></h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="row">
+        <div class="col-lg-8 mx-auto">
+          <div class="timeline" data-aos="fade-up">
+
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="glass-card timeline-card">
+                <div class="timeline-period">2024 — Present</div>
+                <h4>BSc in Information Technology</h4>
+                <div class="institution">
+                  <i class="fas fa-university" aria-hidden="true"></i>
+                  Rajarata University of Sri Lanka
+                </div>
+                <p>
+                  Currently pursuing a Bachelor's degree in Information Technology with a focus on software engineering, database management, and web technologies. Maintaining a strong academic performance while actively participating in tech-related extracurricular activities.
+                </p>
+                <div class="timeline-tags">
+                  <span class="tag">Software Engineering</span>
+                  <span class="tag teal">Database Systems</span>
+                  <span class="tag">Web Technologies</span>
+                  <span class="tag teal">OOP</span>
+                  <span class="tag">Data Structures</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="glass-card timeline-card">
+                <div class="timeline-period">2019 — 2021</div>
+                <h4>Advanced Level — Technology Stream</h4>
+                <div class="institution">
+                  <i class="fas fa-school" aria-hidden="true"></i>
+                  C.W.W.Kannangara Central College, Hunumulla, Sri Lanka
+                </div>
+                <p>
+                  Completed A/Level examinations with strong results in SFT, ET, and ICT. Developed a solid analytical foundation that drives my approach to engineering problems.
+                </p>
+                <div class="timeline-tags">
+                  <span class="tag">Science For Technology</span>
+                  <span class="tag teal">Engineering Technology</span>
+                  <span class="tag">ICT</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="glass-card timeline-card">
+                <div class="timeline-period">Until 2019</div>
+                <h4>Ordinary Level</h4>
+                <div class="institution">
+                  <i class="fas fa-book" aria-hidden="true"></i>
+                  C.W.W.Kannangara Central College, Hunumulla, Sri Lanka
+                </div>
+                <p>
+                  Completed O/Level with distinctions in Mathematics, Science, and ICT, forming the groundwork for my passion in technology and problem solving.
+                </p>
+                <div class="timeline-tags">
+                  <span class="tag">Mathematics</span>
+                  <span class="tag teal">Science</span>
+                  <span class="tag">ICT</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PROJECTS ══════════════════════════════════════════════ -->
+  <section id="projects" aria-label="Projects">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">What I've Built</p>
+        <h2 class="section-title">Featured <span>Projects</span></h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="glass-card project-card" data-aos="fade-up">
+          <div class="project-img">
+            <div class="project-img-bg project-img-1" role="img" aria-label="Wedding Management System project screenshot">
+            </div>
+            <span class="project-tag-corner">JavaScript · Supabase</span>
+            <div class="project-overlay-hover">
+              <a href="#" class="btn-primary" style="padding:10px 20px;font-size:0.78rem;" aria-label="View live demo">Live Demo</a>
+              <a href="#" class="btn-outline" style="padding:10px 20px;font-size:0.78rem;" aria-label="View on GitHub">GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h4>Wedding Management System</h4>
+            <p>A comprehensive wedding planning platform that streamlines the entire event management process. The system enables venue booking, guest management, vendor coordination, budget tracking, event scheduling, and real-time updates, helping couples and organizers manage weddings efficiently from start to finish.</p>
+            <div class="project-tech">
+              <span class="tech-badge">HTML5</span>
+              <span class="tech-badge">CSS</span>
+              <span class="tech-badge">Supabase</span>
+              <span class="tech-badge">JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="https://wedding-invitation-001-amarasebastian.netlify.app/" class="btn-primary" style="padding:9px 20px;font-size:0.78rem;" target="_blank" rel="noopener noreferrer" aria-label="Live demo">
+                <i class="fas fa-external-link-alt" aria-hidden="true"></i> Demo
+              </a>
+              <a href="https://github.com/SenalDilanka/weddingAndEventManagementSite.git" class="btn-outline" target="_blank" rel="noopener noreferrer" style="padding:9px 20px;font-size:0.78rem;" aria-label="GitHub repository">
+                <i class="fab fa-github" aria-hidden="true"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="glass-card project-card" data-aos="fade-up">
+          <div class="project-img">
+            <div class="project-img-bg project-img-2" role="img" aria-label="Customer Relationship Management System project screenshot">
+            </div>
+            <span class="project-tag-corner">React · SpringBoot</span>
+            <div class="project-overlay-hover">
+              <a href="#" class="btn-primary" style="padding:10px 20px;font-size:0.78rem;">Live Demo</a>
+              <a href="#" class="btn-outline" style="padding:10px 20px;font-size:0.78rem;">GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h4>Customer Relationship Management System</h4>
+            <p>A web application built with React, SQL & SpringBoot to manage customer information, interactions, Leads and sales opportunities for businesses.A full-featured CRM application developed to help businesses manage customer information, sales pipelines, leads, and interactions. The system provides centralized data management, activity tracking, reporting tools, and workflow automation to improve customer engagement and business growth.</p>
+            <div class="project-tech">
+              <span class="tech-badge">React</span>
+              <span class="tech-badge">SpringBoot</span>
+              <span class="tech-badge">MySQL</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn-primary" style="padding:9px 20px;font-size:0.78rem;">
+                <i class="fas fa-external-link-alt" aria-hidden="true"></i> Demo
+              </a>
+              <a href="#" class="btn-outline" style="padding:9px 20px;font-size:0.78rem;">
+                <i class="fab fa-github" aria-hidden="true"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="glass-card project-card" data-aos="fade-up">
+          <div class="project-img">
+            <div class="project-img-bg project-img-3" role="img" aria-label="E-Commerce Website project screenshot">
+            </div>
+            <span class="project-tag-corner">HTML · CSS · PHP</span>
+            <div class="project-overlay-hover">
+              <a href="#" class="btn-primary" style="padding:10px 20px;font-size:0.78rem;">Live Demo</a>
+              <a href="#" class="btn-outline" style="padding:10px 20px;font-size:0.78rem;">GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h4>Dish Diary Recipe Website</h4>
+            <p>DishDiary is a responsive web-based recipe management and sharing platform designed for food enthusiasts to discover, create, and manage recipes in one place. The application provides an intuitive user interface where users can browse recipes, learn cooking tips, and contribute their own culinary creations. Built using PHP for server-side processing and JavaScript for interactive features, the system delivers a seamless user experience across devices.</p>
+            <div class="project-tech">
+              <span class="tech-badge">PHP</span>
+              <span class="tech-badge">HTML5</span>
+              <span class="tech-badge">JavaScript</span>
+              <span class="tech-badge">CSS3</span>
+            </div>
+            <div class="project-links">
+              <a href="https://senaldilanka.github.io/Interactive_Web_App_DishDairy/" class="btn-primary" target="_blank" rel="noopener noreferrer" style="padding:9px 20px;font-size:0.78rem;">
+                <i class="fas fa-external-link-alt" aria-hidden="true"></i> Demo
+              </a>
+              <a href="https://github.com/SenalDilanka/DishDiary_Web_App.git" class="btn-outline" target="_blank" rel="noopener noreferrer" style="padding:9px 20px;font-size:0.78rem;">
+                <i class="fab fa-github" aria-hidden="true"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="glass-card project-card" data-aos="fade-up">
+          <div class="project-img">
+            <div class="project-img-bg project-img-4" role="img" aria-label="Portfolio Website project screenshot">
+            </div>
+            <span class="project-tag-corner">HTML · CSS · JS</span>
+            <div class="project-overlay-hover">
+              <a href="#" class="btn-primary" style="padding:10px 20px;font-size:0.78rem;">Live Demo</a>
+              <a href="#" class="btn-outline" style="padding:10px 20px;font-size:0.78rem;">GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h4>Portfolio Website</h4>
+            <p>A modern, responsive personal portfolio with dark/light mode, animations, glassmorphism design, and optimized performance — this very site you're browsing.A modern, responsive personal portfolio designed to showcase projects, skills, and professional experience. Features smooth animations, dark/light mode support, glassmorphism-inspired UI, interactive components, and optimized performance to provide an engaging user experience across all devices.</p>
+            <div class="project-tech">
+              <span class="tech-badge">HTML5</span>
+              <span class="tech-badge">CSS3</span>
+              <span class="tech-badge">JavaScript</span>
+              <span class="tech-badge">Bootstrap</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn-primary" style="padding:9px 20px;font-size:0.78rem;">
+                <i class="fas fa-external-link-alt" aria-hidden="true"></i> Demo
+              </a>
+              <a href="#" class="btn-outline" style="padding:9px 20px;font-size:0.78rem;">
+                <i class="fab fa-github" aria-hidden="true"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="glass-card project-card" data-aos="fade-up">
+          <div class="project-img">
+            <div class="project-img-bg project-img-5" role="img" aria-label="InfoLock project screenshot">
+            </div>
+            <span class="project-tag-corner">C++ · Visual Studio</span>
+            <div class="project-overlay-hover">
+              <a href="#" class="btn-primary" style="padding:10px 20px;font-size:0.78rem;">Live Demo</a>
+              <a href="#" class="btn-outline" style="padding:10px 20px;font-size:0.78rem;">GitHub</a>
+            </div>
+          </div>
+          <div class="project-body">
+            <h4>InfoLock</h4>
+            <p>A desktop encryption tool developed using C++ with Visual Studio (WinForms / MFC / Qt optional) that demonstrates fundamental cryptography concepts through a simple and interactive graphical user interface. The application allows users to encrypt and decrypt text using classical cipher techniques such as Caesar and XOR.</p>
+            <div class="project-tech">
+              <span class="tech-badge">C++</span>
+              <span class="tech-badge">Visual Studio</span>
+              <span class="tech-badge">WinForms</span>
+              <span class="tech-badge">MFC</span>
+            </div>
+            <div class="project-links">
+              <a href="#" class="btn-primary" target="_blank" rel="noopener noreferrer" style="padding:9px 20px;font-size:0.78rem;">
+                <i class="fas fa-external-link-alt" aria-hidden="true"></i> Demo
+              </a>
+              <a href="https://github.com/SenalDilanka/InfoLock.git" class="btn-outline" target="_blank" rel="noopener noreferrer" style="padding:9px 20px;font-size:0.78rem;">
+                <i class="fab fa-github" aria-hidden="true"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6 — CTA -->
+        <div class="glass-card project-card" data-aos="fade-up" style="justify-content:center;align-items:center;text-align:center;min-height:300px;background:linear-gradient(135deg,rgba(200,169,110,0.05),rgba(78,205,196,0.05));">
+          <div style="padding:40px 32px;">
+            <div style="font-size:2.5rem;color:var(--accent);opacity:0.5;margin-bottom:16px;">
+              <i class="fas fa-plus-circle" aria-hidden="true"></i>
+            </div>
+            <h4 style="font-family:var(--font-display);font-size:1.15rem;color:var(--text-primary);margin-bottom:10px;">More Coming Soon</h4>
+            <p style="font-size:0.86rem;color:var(--text-muted);margin-bottom:24px;">Always building, always learning. Check my GitHub for the latest.</p>
+            <a href="https://github.com/SenalDilanka" target="_blank" rel="noopener noreferrer" class="btn-outline" style="font-size:0.82rem;">
+              <i class="fab fa-github" aria-hidden="true"></i> Visit GitHub
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ EXPERIENCE ═══════════════════════════════════════════ -->
+  <section id="experience" aria-label="Experience">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Professional Journey</p>
+        <h2 class="section-title">My <span>Experience</span></h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="experience-grid">
+
+        <div class="glass-card exp-card" data-aos="fade-up">
+          <div class="exp-icon"><i class="fas fa-search" aria-hidden="true"></i></div>
+          <h4>QA Engineer Intern</h4>
+          <div class="exp-meta">
+            PayMedia, Sri Lanka
+            <span>·</span>
+            Feb 2026 — Aug 2026
+          </div>
+          <p>Assisted in ensuring software quality through manual and automated testing processes. Collaborated with developers to identify defects, validate system functionality, and improve application reliability.</p>
+          <ul>
+            <li>Automated web application testing using Selenium</li>
+            <li>Performed API testing with Postman</li>
+            <li>Reported and tracked defects throughout the testing lifecycle</li>
+          </ul>
+        </div>
+
+        <div class="glass-card exp-card" data-aos="fade-up">
+          <div class="exp-icon" style="background:var(--teal-dim);border-color:rgba(78,205,196,0.25);color:var(--teal);">
+            <i class="fas fa-briefcase" aria-hidden="true"></i>
+          </div>
+          <h4>Freelance Web Developer</h4>
+          <div class="exp-meta" style="color:var(--teal);">
+            Self-employed
+            <span>·</span>
+            2023 — 2025
+          </div>
+          <p>Delivering custom websites and web applications to small businesses and entrepreneurs across Sri Lanka and internationally.</p>
+          <ul>
+            <li>Built 5+ client websites from concept to deployment</li>
+            <li>Managed client communication and project timelines</li>
+            <li>Delivered responsive, SEO-optimized web solutions</li>
+          </ul>
+        </div>
+
+        <div class="glass-card exp-card" data-aos="fade-up">
+          <div class="exp-icon" style="background:rgba(255,107,107,0.1);border-color:rgba(255,107,107,0.25);color:var(--rose);">
+            <i class="fas fa-hands-helping" aria-hidden="true"></i>
+          </div>
+          <h4>Volunteer — IEEE Student Branch</h4>
+          <div class="exp-meta" style="color:var(--rose);">
+            Rajarata University of Sri Lanka
+            <span>·</span>
+            Dec 2025 — Present
+          </div>
+          <p>Active member of the university IEEE Student Branch, supporting tech events, workshops, and community outreach programs for fellow undergraduates.</p>
+          <ul>
+            <li>Organized tech workshops for 100+ students</li>
+            <li>Assisted in hackathon event coordination</li>
+            <li>Created digital content for social media outreach</li>
+          </ul>
+        </div>
+
+        <div class="glass-card exp-card" data-aos="fade-up">
+          <div class="exp-icon" style="background:linear-gradient(135deg,var(--accent-dim),var(--teal-dim));">
+            <i class="fas fa-laptop-code" aria-hidden="true"></i>
+          </div>
+          <h4>Machine Learning Intern</h4>
+          <div class="exp-meta">
+            FlyRank.ai
+            <span>·</span>
+            July 2026 — Jan 2027
+          </div>
+          <p>Working on AI and machine learning projects involving data analysis, model development, and performance optimization. Collaborating with engineers to build intelligent solutions and improve model accuracy.</p>
+          <ul>
+            <li>Analyzing datasets to identify patterns and insights</li>
+            <li>Collaborating with teams to integrate AI-driven solutions</li>
+            <li>Evaluating and optimizing model performance</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CERTIFICATIONS ════════════════════════════════════════ -->
+  <section id="certifications" style="background:var(--bg-primary);" aria-label="Certifications">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Continuous Learning</p>
+        <h2 class="section-title">Certifications & <span>Achievements</span></h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="certs-grid">
+        <div class="glass-card cert-card" data-aos="fade-up">
+          <div class="cert-badge gold"><i class="fab fa-html5" aria-hidden="true"></i></div>
+          <h4>Responsive Web Design</h4>
+          <div class="cert-org">University Of Moratuwa - CODL</div>
+          <p>Completed 300+ hours of curriculum covering HTML, CSS, Flexbox, Grid and accessibility best practices.</p>
+        </div>
+
+        <div class="glass-card cert-card" data-aos="fade-up">
+          <div class="cert-badge teal"><i class="fab fa-python" aria-hidden="true"></i></div>
+          <h4>Python for Everybody</h4>
+          <div class="cert-org">University Of Moratuwa - CODL</div>
+          <p>Covered Python fundamentals, data structures, web scraping, databases, and data visualization.</p>
+        </div>
+
+        <div class="glass-card cert-card" data-aos="fade-up">
+          <div class="cert-badge rose"><i class="fas fa-database" aria-hidden="true"></i></div>
+          <h4>SQL & Database Design</h4>
+          <div class="cert-org">Udemy</div>
+          <p>Advanced SQL queries, normalization, stored procedures, triggers, and database performance tuning.</p>
+        </div>
+
+        <div class="glass-card cert-card" data-aos="fade-up">
+          <div class="cert-badge gold"><i class="fab fa-js" aria-hidden="true"></i></div>
+          <h4>JavaScript Algorithms & DS</h4>
+          <div class="cert-org">freeCodeCamp</div>
+          <p>In-depth coverage of algorithms, data structures, OOP, functional programming, and ES6+ features.</p>
+        </div>
+
+        <div class="glass-card cert-card" data-aos="fade-up">
+          <div class="cert-badge teal"><i class="fas fa-bug" aria-hidden="true"></i></div>
+          <h4>Postman API Testing</h4>
+          <div class="cert-org">Postman</div>
+          <p>API request creation, testing, automation, debugging, collection management, and collaborative API development practices.</p>
+        </div>
+
+        <div class="glass-card cert-card" data-aos="fade-up">
+          <div class="cert-badge rose"><i class="fas fa-robot" aria-hidden="true"></i></div>
+          <h4>AI / Prompt Engineering</h4>
+          <div class="cert-org">AWS AI</div>
+          <p>Learn fundamentals of machine learning, generative AI, Amazon Bedrock, SageMaker, prompt engineering, AI model deployment, and cloud-based AI solution development.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ SERVICES ══════════════════════════════════════════════ -->
+  <section id="services" aria-label="Services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">What I Offer</p>
+        <h2 class="section-title">My <span>Services</span></h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="services-grid">
+        <div class="glass-card service-card" data-aos="fade-up">
+          <div class="service-icon"><i class="fas fa-globe" aria-hidden="true"></i></div>
+          <h4>Web Development</h4>
+          <p>End-to-end web applications built with modern technologies, clean architecture, and industry best practices.</p>
+        </div>
+
+        <div class="glass-card service-card" data-aos="fade-up">
+          <div class="service-icon"><i class="fas fa-desktop" aria-hidden="true"></i></div>
+          <h4>Frontend Development</h4>
+          <p>Pixel-perfect, responsive user interfaces with smooth animations, accessibility compliance, and exceptional UX.</p>
+        </div>
+
+        <div class="glass-card service-card" data-aos="fade-up">
+          <div class="service-icon"><i class="fas fa-server" aria-hidden="true"></i></div>
+          <h4>Backend Development</h4>
+          <p>Robust server-side logic, RESTful APIs, authentication systems, and scalable database architecture.</p>
+        </div>
+
+        <div class="glass-card service-card" data-aos="fade-up">
+          <div class="service-icon"><i class="fas fa-bug" aria-hidden="true"></i></div>
+          <h4>QA Testing</h4>
+          <p>Software testing, Postman API validation, defect management, and quality assurance.</p>
+        </div>
+
+        <div class="glass-card service-card" data-aos="fade-up">
+          <div class="service-icon"><i class="fas fa-database" aria-hidden="true"></i></div>
+          <h4>Database Design</h4>
+          <p>Normalized relational database schemas, query optimization, stored procedures, and data modeling.</p>
+        </div>
+
+        <div class="glass-card service-card" data-aos="fade-up">
+          <div class="service-icon"><i class="fas fa-mobile-alt" aria-hidden="true"></i></div>
+          <h4>Responsive Design</h4>
+          <p>Mobile-first, cross-browser compatible layouts that look stunning on every screen size and device.</p>
+        </div>
+
+        <div class="glass-card service-card" data-aos="fade-up">
+          <div class="service-icon"><i class="fas fa-search" aria-hidden="true"></i></div>
+          <h4>SEO Optimization</h4>
+          <p>On-page SEO, semantic HTML, page speed optimization, and structured data to improve search visibility.</p>
+        </div>
+
+        <div class="glass-card service-card" data-aos="fade-up">
+          <div class="service-icon"><i class="fas fa-wrench" aria-hidden="true"></i></div>
+          <h4>Maintenance & Support</h4>
+          <p>Ongoing website maintenance, bug fixes, security updates, and performance monitoring services.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ TESTIMONIALS ══════════════════════════════════════════ -->
+  <section id="testimonials" style="background:var(--bg-secondary);" aria-label="Testimonials">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">What People Say</p>
+        <h2 class="section-title">Client <span>Testimonials</span></h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <div class="glass-card testimonial-card" data-aos="fade-up">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <div class="testimonial-quote">"</div>
+          <p>An incredibly talented developer. The Wedding Planner website delivered exceeded all our expectations — beautiful design, fast, and works perfectly on mobile and desktop. Highly recommended!</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">IR</div>
+            <div class="author-info">
+              <div class="name">Ishan Rashmika</div>
+              <div class="role">Wedding Planner, Negombo</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card testimonial-card" data-aos="fade-up">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <div class="testimonial-quote">"</div>
+          <p>One of the most dedicated students I've had the pleasure of teaching. Shows exceptional ability to translate theoretical knowledge into practical, working solutions.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:linear-gradient(135deg,var(--teal),var(--accent));">HK</div>
+            <div class="author-info">
+              <div class="name">Dr. H. Kulatunga</div>
+              <div class="role">Senior Lecturer, IT Department</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card testimonial-card" data-aos="fade-up">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <div class="testimonial-quote">"</div>
+          <p>A great team player and a go-to person when we faced complex technical challenges. Their code is always clean, well-documented, testing is efficient and pinpoint accurate, and they delivered ahead of schedule.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" style="background:linear-gradient(135deg,var(--rose),var(--accent));">SS</div>
+            <div class="author-info">
+              <div class="name">Senandi Silva</div>
+              <div class="role">PM, Paymedia Internship Project</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CONTACT ═══════════════════════════════════════════════ -->
+  <section id="contact" aria-label="Contact">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label">Let's Work Together</p>
+        <h2 class="section-title">Get In <span>Touch</span></h2>
+        <div class="section-divider"></div>
+      </div>
+
+      <div class="contact-layout">
+        <!-- Info -->
+        <div data-aos="fade-right">
+          <h3>Ready to start a project?</h3>
+          <p>I'm currently open to internship opportunities, freelance projects, and full-time positions. Whether you have a project in mind or just want to connect, I'd love to hear from you.</p>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-envelope" aria-hidden="true"></i></div>
+            <div class="contact-item-text">
+              <div class="label">Email</div>
+              <div class="value"><a href="mailto:[Your Email]" style="color:var(--text-primary);">senaldilanka461@gmail.com</a></div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon" style="background:var(--teal-dim);border-color:rgba(78,205,196,0.25);color:var(--teal);">
+              <i class="fas fa-phone" aria-hidden="true"></i>
+            </div>
+            <div class="contact-item-text">
+              <div class="label">Phone</div>
+              <div class="value"><a href="tel:+94XXXXXXXXX" style="color:var(--text-primary);">+94 76 191 2990</a></div>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon" style="background:rgba(255,107,107,0.1);border-color:rgba(255,107,107,0.25);color:var(--rose);">
+              <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+            </div>
+            <div class="contact-item-text">
+              <div class="label">Location</div>
+              <div class="value">Sri Lanka 🇱🇰</div>
+            </div>
+          </div>
+
+          <div class="social-row">
+            <a href="https://github.com/SenalDilanka" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/senal-dilanka-dilhan" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <!--<a href="#" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Twitter">
+              <i class="fab fa-x-twitter"></i>
+            </a>-->
+            <!--<a href="#" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>-->
+            <!--<a href="#" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a> -->
+          </div>
+        </div>
+
+        <!-- Form -->
+        <div class="glass-card contact-form" data-aos="fade-left">
+          <div id="form-success" class="form-success" role="alert">
+            <i class="fas fa-check-circle" aria-hidden="true"></i>
+            Message sent! I'll get back to you within 24 hours.
+          </div>
+
+          <form id="contact-form" novalidate aria-label="Contact form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" name="fname" placeholder="Kasun" required autocomplete="given-name" />
+              </div>
+              <div class="form-group">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" name="lname" placeholder="Perera" required autocomplete="family-name" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="kasun@example.com" required autocomplete="email" />
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject" required>
+                <option value="" disabled selected>Select a topic…</option>
+                <option value="internship">Internship Opportunity</option>
+                <option value="freelance">Freelance Project</option>
+                <option value="fulltime">Full-time Position</option>
+                <option value="collab">Collaboration</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" placeholder="Tell me about your project or opportunity…" required></textarea>
+            </div>
+
+            <button type="submit" class="btn-primary" style="width:100%;justify-content:center;padding:16px;">
+              <i class="fas fa-paper-plane" aria-hidden="true"></i> Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+      
+      <!-- Map -->
+      <div class="map-wrap" data-aos="fade-up">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d253682.39559800088!2d79.77190635!3d6.9218358!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae253d10f7a7003%3A0x320b2e4d32d3838d!2sColombo%2C%20Sri%20Lanka!5e0!3m2!1sen!2slk!4v1700000000000!5m2!1sen!2slk"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Location map — Sri Lanka"
+          aria-label="Google Maps showing Sri Lanka">
+        </iframe>
+      </div>
+    
+    </div> 
+  </section>
+
+  <!-- ══ FOOTER ════════════════════════════════════════════════ -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="logo">Senal Dilanka</div>
+          <p>IT Undergraduate & Future Software & QA Engineer from Sri Lanka, passionate about building elegant, high-performance digital solutions.</p>
+          <div class="social-row" style="margin-top:20px;">
+            <a href="https://github.com/SenalDilanka" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/senal-dilanka-dilhan" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="mailto:senaldilanka461@gmail.com" class="social-btn" aria-label="Email"><i class="fas fa-envelope"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h5>Navigation</h5>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#projects">Projects</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>More</h5>
+          <ul>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Services</h5>
+          <ul>
+            <li><a href="#services">Web Development</a></li>
+            <li><a href="#services">Frontend Dev</a></li>
+            <li><a href="#services">Backend Dev</a></li>
+            <li><a href="#services">UI/UX Design</a></li>
+            <li><a href="#services">Database Design</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> <strong>Senal Dilanka</strong> <!--Crafted with <span class="heart">♥</span> in Sri Lanka.--></p>
+        <p style="font-size:0.78rem;color:var(--text-muted);">Built with HTML5 · CSS3 · JavaScript · Bootstrap 5</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button id="scroll-top" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
